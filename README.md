@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/145b3550-e188-4255-ab36-bb9ecb8ea307" width="160" alt="Tricksty icon" />
+<img src="icon.png" width="160" alt="Tricksty icon" />
 
 # Tricksty
 
