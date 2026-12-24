@@ -16,6 +16,14 @@ A simple media downloader for Android and macOS.
 | Android 10 or newer | `Tricksty v3.0.0.apk` |
 | macOS (Apple silicon) | `Tricksty v3.0.0.dmg` |
 
+## Screenshots
+
+| <img src="screenshots/download.webp" width="420" alt="The start screen, where you paste a link" /> | <img src="screenshots/link.webp" width="420" alt="A video that was found, with its qualities" /> |
+|:---:|:---:|
+| Paste a link | Pick the quality |
+| <img src="screenshots/library.webp" width="420" alt="The library, grouped by date" /> | <img src="screenshots/settings.webp" width="420" alt="The settings" /> |
+| Find what you saved | Light or dark |
+
 ## Install on Android
 
 Download `Tricksty v3.0.0.apk` and open it.<br>
