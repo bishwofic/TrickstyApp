@@ -13,12 +13,12 @@ A simple media downloader for Android and macOS.
 
 | Platform | File |
 |:---:|:---:|
-| Android 10 or newer | `TrickstyDownloader.apk` |
-| macOS (Apple silicon) | `Tricksty.dmg` |
+| Android 10 or newer | `Tricksty v3.0.0.apk` |
+| macOS (Apple silicon) | `Tricksty v3.0.0.dmg` |
 
 ## Install on Android
 
-Download `TrickstyDownloader.apk` and open it.<br>
+Download `Tricksty v3.0.0.apk` and open it.<br>
 If Android asks, allow your browser to install apps.<br>
 Tap **Install**.
 
@@ -26,7 +26,7 @@ To update, install the new version over the old one.
 
 ## Install on macOS
 
-Download `Tricksty.dmg` and open it.<br>
+Download `Tricksty v3.0.0.dmg` and open it.<br>
 Drag Tricksty into **Applications**.<br>
 If macOS blocks it, go to **System Settings > Privacy & Security** and choose **Open Anyway**.
 
